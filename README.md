@@ -10,7 +10,9 @@
 - [SKILL.md](skills/relative-typography/SKILL.md)：模型的入口与执行规则。
 - [研究与来源](skills/relative-typography/references/research.md)：Apple 原始数据、比值推导、中英分析、证据边界；核验于 2026-10-17。
 - [版式规则](skills/relative-typography/references/layout-rules.md)：字重、字面、行高、栏宽、密度与空间的联动。
-- [媒介映射与示例](skills/relative-typography/references/adapters-and-examples.md)：Web、Figma、展板与计算器用法。
+- [媒介映射与示例](skills/relative-typography/references/adapters-and-examples.md) 涵盖 Web、Figma、展板、图表标签、代码排版与计算器用法。
+
+图表、代码与界面如何组合成演示画面，见独立项目 [Visual Study](https://github.com/KLK-kr4k3n/visual_study)。两个项目可单独使用。
 
 安装时，将 `skills/relative-typography/` 整个文件夹复制到你的技能目录，例如 `~/.codex/skills/relative-typography/`。在支持该技能目录的工具中调用：
 
